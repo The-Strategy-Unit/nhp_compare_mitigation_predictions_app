@@ -178,8 +178,8 @@ app_ui <- function(request) {
                 ),
                 "Select whether values are shown as the amount mitigated
                 (default) or its inversion: the expected level of activity
-                following mitigation (i.e. the format presented in the NHP
-                Inputs app)."
+                following mitigation (i.e. the format presented in the OpenPlan
+                hospital demand model inputs app)."
               ),
               choices = c(
                 "Percent of activity mitigated",
@@ -611,8 +611,8 @@ app_ui <- function(request) {
                           bsicons::bs_icon("info-circle")
                         ),
                         "Schemes' low or high 80% confidence interval selection
-                        in the NHP inputs app, or the range of these, or the
-                        midpoint of these."
+                        in the OpenPlan hospital demand model inputs app, or
+                        the range of these, or the midpoint of these."
                       ),
                       choices = c(
                         Submitted = "value_binary",
@@ -1284,7 +1284,7 @@ golem_add_external_resources <- function() {
     favicon(),
     bundle_resources(
       path = app_sys("app/www"),
-      app_title = "NHP mitigator comparisons"
+      app_title = "Compare NHP Activity Mitigation Predictions"
     )
     # Add here other external resources
     # for example, you can add shinyalert::useShinyalert()
