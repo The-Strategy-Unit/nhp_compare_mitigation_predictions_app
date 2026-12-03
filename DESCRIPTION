@@ -1,6 +1,6 @@
 Package: nhp.compare.mitigation.predictions.app
 Title: Compare NHP Activity Mitigation Predictions
-Version: 0.12.2
+Version: 0.12.3
 Authors@R: c(
     person("Matt", "Dray", , "matt.dray@nhs.net", role = c("cre", "aut")),
     person("Craig", "Parylo", role = "aut"),
@@ -9,8 +9,9 @@ Authors@R: c(
     person("Ozayr", "Mohammed", role = "ctb"),
     person("Claire", "Welsh", role = "ctb")
   )
-Description: Compare predictions of potentially-mitigatable activity by
-    users of the New Hospital Programme demand model.
+Description: Compare predictions of potentially-mitigatable activity in
+    the OpenPlan hospital demand model by schemes in the New Hospital
+    Programme (NHP).
 License: MIT + file LICENSE
 Depends:
     R (>= 4.2.0)
@@ -57,8 +58,8 @@ Suggests:
     testthat (>= 3.0.0),
     withr
 Remotes:
-    The-Strategy-Unit/azkit,
-    dreamRs/datamods
+    dreamRs/datamods,
+    The-Strategy-Unit/azkit
 Config/roxygen2/version: 8.0.0
 Config/testthat/edition: 3
 Encoding: UTF-8
