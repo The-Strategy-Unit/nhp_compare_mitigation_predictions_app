@@ -8,10 +8,10 @@
 
 ## Purpose
 
-Compare predictions of potentially-mitigatable activity by users of the New Hospital Programme (NHP) [demand model](https://github.com/the-Strategy-Unit/nhp_project_information).
-Intended primarily to help schemes refine and finalise their scenarios.
+Compare predictions of potentially-mitigatable activity by users of the [OpenPlan hospital demand model](https://github.com/the-Strategy-Unit/nhp_project_information).
+Intended primarily to help schemes in the New Hospital Programme (NHP) to refine and finalise their scenarios.
 
-The app is [deployed to Posit Connect](https://connect.strategyunitwm.nhs.uk/nhp/compare-mitigation-predictions/) (login/permissions required).
+The app is [deployed to Posit Connect](https://connect.strategyunitwm.nhs.uk/nhp/compare-mitigation-predictions/) (login/permissions required) and there is also [a development version](https://connect.strategyunitwm.nhs.uk/nhp/compare-mitigation-predictions-dev/) (developers only).
 
 ## For developers
 
@@ -63,12 +63,15 @@ It also saves [a CSV file to another pin](https://connect.strategyunitwm.nhs.uk/
 The app then reads data from these pins using [the {pins} package](https://pins.rstudio.com/).
 A [blogpost by the Data Science team](https://the-strategy-unit.github.io/data_science/blogs/posts/2024-05-22-storing-data-safely/#posit-connect-pins) contains a note on authenticating RStudio with Posit Connect, should you need to.
 
-Schemes run many scenarios, but the app only displays data from a single scenario; by preference the one used in their validation report, otherwise their 'final' report.
-MRMs tell the Data Science team which particular results file should be labelled manually on Azure with the 'run stage' metadata
-There's [a handy lookup table](https://connect.strategyunitwm.nhs.uk/nhp/tagged_runs/nhp-tagged-runs.html) (login/permissions required) where you can see the scenario files that have been given run-stage metadata.
-
 #### Supporting
 
 Some supporting data is `hosted in inst/app/data/reference/`.
 This includes scheme lookups and data from [the National Elicitation Exercise (NEE)](https://doi.org/10.1136/bmjopen-2024-084632).
 The lookup for Types of Mitigatable Activity (TPMAs) is sourced from [the central TPMAs repository](htpps://github.com/The-Strategy-Unit/TPMAs).
+
+### Scenario tagging
+
+Schemes run many scenarios, but the app only displays data from a single scenario; by preference the one used in their 'validation' report, otherwise their 'final' report.
+There's [a handy lookup table](https://connect.strategyunitwm.nhs.uk/nhp/tagged_runs/nhp-tagged-runs.html) (login/permissions required) where you can see the scenario files that have been given run-stage metadata.
+Model Relationship Managers (MRMs) tell the Data Science team which particular results file should be labelled in Azure Table Storage with the 'run stage' metadata.
+You can [read more about that process](https://github.com/The-Strategy-Unit/nhp_tagged_runs/wiki/Process).

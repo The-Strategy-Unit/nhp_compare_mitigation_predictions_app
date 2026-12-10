@@ -2,7 +2,7 @@ Scenario selection
 
 * The data presented in this app originates from model scenarios that each scheme has used in the 'validation' stage of reporting, otherwise the original outputs ('final') stage.
 * The results of [the National Elicitation Exercise (NEE)](https://doi.org/10.1136/bmjopen-2024-084632) (expert predictions for 2039/40) are presented in the app for reference, but note that some TPMAs were not part of that exercise.
-* Data were recorded in [the NHP Inputs app](https://connect.strategyunitwm.nhs.uk/nhp/inputs/) as 80% prediction intervals (a lower and upper value) for a chosen horizon (final) year, but you can choose to view the data here as the percent of activity mitigated instead.
+* Data were recorded in [the OpenPlan hospital demand model inputs app](https://connect.strategyunitwm.nhs.uk/nhp/inputs/) as 80% prediction intervals (a lower and upper value) for a chosen horizon (final) year, but you can choose to view the data here as the percent of activity mitigated instead.
 
 The 80% prediction interval:
 

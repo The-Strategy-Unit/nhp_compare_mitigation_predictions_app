@@ -1,1 +1,1 @@
-Compare predictions about future activity rates for **Types of Potentially-Mitigatable Activity (TPMAs)** selected by schemes in the New Hospital Programme (NHP) modelling process.
+Compare predictions about future activity rates for **Types of Potentially-Mitigatable Activity (TPMAs)** selected by schemes in the New Hospital Programme (NHP), as part of the [OpenPlan hospital demand modelling process](https://connect.strategyunitwm.nhs.uk/nhp/project_information/).
